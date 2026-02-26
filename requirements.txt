@@ -1,0 +1,9 @@
+streamlit
+openai
+anthropic
+
+python-dotenv
+watchdog
+google-generativeai
+openpyxl
+opencv-python-headless
